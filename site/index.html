@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An exploratory search for possible Venus skylights in Magellan radar data. Browse source-bound evidence, methods and the limits of the results.">
+  <meta name="color-scheme" content="dark light">
+  <title>Venus skylights | A search in old radar data</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data/candidates.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead wrap">
+  <a class="wordmark" href="#">VENUS <span>SKYLIGHTS</span></a>
+  <nav aria-label="Main navigation"><a href="#approach">Approach</a><a href="#evidence">Evidence</a><a href="#limits">Limits</a><a href="#sources">Sources</a></nav>
+</header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="title">
+    <div class="hero-copy"><p class="eyebrow">Magellan radar / exploratory research</p>
+      <h1 id="title">Can old radar reveal<br> <em>new places to look?</em></h1>
+      <p class="deck">Searching Venus for features that might deserve a closer look as possible skylights into subsurface cavities.</p>
+      <p class="status">Research in progress. No confirmed skylights.</p>
+      <div class="actions"><a class="button" href="#evidence">Explore the evidence</a><a class="text-link" href="#approach">How the search works</a></div>
+    </div>
+    <figure class="hero-figure"><div id="hero-pair" class="hero-pair" aria-label="Two saved radar looks at the card-22 vicinity"></div><figcaption><span class="label">A real example / card-22</span>Zoomed displays around nominal locations in two radar contexts. A qualitative counterpart is recognizable; precise registration and physical interpretation remain unqualified.</figcaption></figure>
+  </section>
+  <section class="summary wrap" aria-label="Current evidence snapshot"><div><strong>35</strong><span>reviewed proposals</span></div><div><strong>71</strong><span>retained native context images</span></div><div><strong>15</strong><span>complete nominal left/right window pairs</span></div><p>A development subset, not an accuracy benchmark or a count of pits. Snapshot: December 6, 2026.</p></section>
+  <section id="approach" class="section light"><div class="wrap approach-grid"><div><p class="eyebrow">The research question</p><h2>Patterns are candidates.<br>They are not discoveries.</h2><p>Magellan's archived radar images contain compact dark and bright features that can resemble pits. Ordinary terrain, look geometry and image artifacts can produce similar appearances.</p><p>The challenge is to distinguish those explanations, while keeping each proposal traceable to its original observations.</p></div><ol class="steps"><li><h3>Generate reviewable proposals</h3><p>A compact template scanner finds local radar patterns. Its score measures template response, not the probability of a skylight.</p></li><li><h3>Bring the evidence together</h3><p>Retain the source tile, nominal position, available radar looks, image support and geological context. Missing coverage stays unknown.</p></li><li><h3>Crosscheck before interpretation</h3><p>Inspect surrounding structure and possible counterparts. Keep visual resemblance separate from precise registration and physical classification.</p></li></ol></div></section>
+  <section class="lesson wrap"><p class="eyebrow">What the work has shown</p><h2>Finding a crescent<br>is the easy part.</h2><div><p>Most compact shortlisted features show the bright-crescent pattern the templates were designed to find. That is selection behavior, not independent evidence for cavities.</p><p>Crosschecks produced some recognizable qualitative counterparts, but no demonstrated pit-versus-mound discriminator. Completed random-window reviews also failed to establish geological discrimination.</p><a class="text-link" href="#limits">Read the limits of these results</a></div></section>
+  <section id="evidence" class="section light"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Browse the retained observations</p><h2>The evidence, with its uncertainties.</h2></div><a class="download" href="data/candidates.csv" download>Download public CSV</a></div><p class="intro">All 35 proposals remain in their original order. Appearance groups are AI descriptive review labels, not expert geological classifications. Open a case to see its available radar contexts and current written observations.</p>
+    <div class="filters"><label>Find a card or source<input id="search" type="search" placeholder="card-22 or FL31S227" autocomplete="off"></label><label>Appearance<select id="group-filter"><option value="">All appearance groups</option><option value="compact_unresolved">Compact, unresolved</option><option value="extended_structure">Extended structure</option><option value="weak_or_unresolved">Weak or unresolved</option></select></label><label>Nominal coverage<select id="coverage-filter"><option value="">All coverage states</option><option value="complete">Complete left/right windows</option><option value="other">Complete pair not established</option></select></label><button id="reset" type="button">Reset</button></div>
+    <p id="result-count" class="result-count" role="status" aria-live="polite"></p><div id="gallery" class="gallery"></div><p id="empty" hidden>No cases match. Reset the filters to restore the complete set.</p>
+  </div></section>
+  <section id="limits" class="section limits wrap"><div><p class="eyebrow">Where the evidence stops</p><h2>A useful search.<br>An unresolved interpretation.</h2></div><div class="limit-list"><article><h3>Radar support is not object identity</h3><p>Complete 129 by 129 pixel windows in two source families establish available data at nominal coordinates. They do not prove that the same physical object has been identified or registered.</p></article><article><h3>Pixel spacing is not resolving power</h3><p>The native grid spacing is 75 m. A feature's physical boundary, depth or internal structure cannot be inferred just by counting those pixels.</p></article><article><h3>No calibrated accuracy or completeness</h3><p>The reviewed cases are exposed development data. They do not establish detection precision, recall, a false-positive rate or a planetary completeness estimate.</p></article><article><h3>The next step needs different evidence</h3><p>Further filtering needs a defensible physical discriminator and independently assessed examples. A larger score database or repeated template tuning would not supply that missing validation.</p></article></div></section>
+  <section id="sources" class="section light"><div class="wrap sources-grid"><div><p class="eyebrow">Read further</p><h2>Built on archived data<br>and published research.</h2><p>This is an independent, AI-assisted research and engineering project. Code development and the retained qualitative annotations used AI assistance; the annotations are not independent expert review.</p></div><ul class="source-list"><li><a href="https://pds-geosciences.wustl.edu/missions/magellan/">NASA PDS Magellan archive</a><span>The mission's radar and supporting data.</span></li><li><a href="https://doi.org/10.1038/s41467-026-68643-6">Carrer and colleagues, 2026</a><span>The published proposed lava-tube observation at Nyx Mons, a development reference for this project.</span></li><li><a href="https://iris.unitn.it/handle/11572/437027">Carrer, Diana and Bruzzone, 2024</a><span>Assessing pit-crater morphometry from orbital SAR data.</span></li><li><a href="https://doi.org/10.1029/2023JE007753">Hahn and Byrne, 2023</a><span>A morphological and spatial analysis of volcanoes on Venus.</span></li></ul></div></section>
+</main>
+<footer class="wrap footer"><p>Venus skylights / Research in progress</p><p>Project by <a href="https://github.com/spskelly">Shawn</a>. This site presents development evidence, not a discovery announcement or a frozen scientific catalog.</p></footer>
+<dialog id="case-dialog" aria-labelledby="case-title"><div class="dialog-bar"><span class="label">Source-bound development evidence</span><button id="close-dialog" type="button" aria-label="Close case">Close</button></div><div id="case-detail"></div></dialog>
+</body>
+</html>
