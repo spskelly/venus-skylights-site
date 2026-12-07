@@ -11,6 +11,8 @@ import re
 MAX_BYTES=64*1024**2
 BASE={'index.html','style.css','site.js','.nojekyll','data/candidates.js','data/candidates.json','data/candidates.csv'}
 SECRET=re.compile(r'(?:(?<![A-Za-z0-9])[A-Za-z]:[\\/]|/(?:home|Users)/|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[A-Z0-9]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)')
+# This exact cited public URL contains /home/ but is not a local home directory.
+GEOLOGY_SOURCE_URL='https://www.arcgis.com/home/item.html?id=962dcfd6b5b64b21a922bc9b6c94ad78'
 
 
 def need(ok,message):
@@ -77,7 +79,7 @@ def inspect(site):
         with path.open('rb') as stream:raw=stream.read(MAX_BYTES+1)
         after=path.stat();need(len(raw)==stat.st_size and (stat.st_size,stat.st_mtime_ns)==(after.st_size,after.st_mtime_ns),'File changed during verification')
         if relative.endswith('.png'):need(raw.startswith(b'\x89PNG\r\n\x1a\n'),'Asset is not PNG')
-        else:need(SECRET.search(raw.decode('utf-8')) is None,'Private path or secret in public text: '+relative)
+        else:need(SECRET.search(raw.decode('utf-8').replace(GEOLOGY_SOURCE_URL,'')) is None,'Private path or secret in public text: '+relative)
         records.append(dict(path=relative,bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest()))
     script=(site/'data/candidates.js').read_text(encoding='utf-8')
     prefix='window.VENUS_DATA = ';need(script.startswith(prefix) and script.rstrip().endswith(';'),'Invalid public JS envelope')
