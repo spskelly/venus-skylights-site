@@ -167,7 +167,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-75.86772367488413&lng=-22.699664124005324&z=8"
     },
     {
       "card_id": "card-02",
@@ -340,7 +341,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-82.49001269370704&lng=23.22527614980381&z=8"
     },
     {
       "card_id": "card-03",
@@ -539,7 +541,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-21.465772041791055&lng=84.48951250093138&z=8"
     },
     {
       "card_id": "card-04",
@@ -681,7 +684,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-50.46515258638175&lng=56.74328191747675&z=8"
     },
     {
       "card_id": "card-05",
@@ -850,7 +854,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-75.2697682169018&lng=-121.26593457041605&z=8"
     },
     {
       "card_id": "card-06",
@@ -1008,7 +1013,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-45.604964161437294&lng=-58.62430852837292&z=8"
     },
     {
       "card_id": "card-07",
@@ -1177,7 +1183,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-77.87340660874611&lng=93.840308711531&z=8"
     },
     {
       "card_id": "card-08",
@@ -1358,7 +1365,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-70.03266460538563&lng=106.49344356813853&z=8"
     },
     {
       "card_id": "card-09",
@@ -1538,7 +1546,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=72.51434401622306&lng=36.88654464208947&z=8"
     },
     {
       "card_id": "card-10",
@@ -1737,7 +1746,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-22.352950245917196&lng=91.52880692658195&z=8"
     },
     {
       "card_id": "card-11",
@@ -1910,7 +1920,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-47.40824847587973&lng=176.42510755263405&z=8"
     },
     {
       "card_id": "card-12",
@@ -2059,7 +2070,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-42.550373542022534&lng=35.40900749926321&z=8"
     },
     {
       "card_id": "card-13",
@@ -2244,7 +2256,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-49.91246434501913&lng=160.59464468123136&z=8"
     },
     {
       "card_id": "card-14",
@@ -2386,7 +2399,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-71.30172209162608&lng=65.23366431778734&z=8"
     },
     {
       "card_id": "card-15",
@@ -2555,7 +2569,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-47.94299961585681&lng=-167.08131089587602&z=8"
     },
     {
       "card_id": "card-16",
@@ -2724,7 +2739,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-57.9238280382048&lng=-15.885353723721664&z=8"
     },
     {
       "card_id": "card-17",
@@ -2901,7 +2917,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-25.10998203777197&lng=-171.52950072982412&z=8"
     },
     {
       "card_id": "card-18",
@@ -3116,7 +3133,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-42.55960563341656&lng=71.39341734490246&z=8"
     },
     {
       "card_id": "card-19",
@@ -3285,7 +3303,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-30.4488216630803&lng=-136.77010541323364&z=8"
     },
     {
       "card_id": "card-20",
@@ -3500,7 +3519,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-35.16537458252124&lng=140.80862569812558&z=8"
     },
     {
       "card_id": "card-21",
@@ -3689,7 +3709,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-47.864171758569356&lng=35.86788640431579&z=8"
     },
     {
       "card_id": "card-22",
@@ -3861,7 +3882,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-30.87775883246431&lng=-133.54992682946758&z=8"
     },
     {
       "card_id": "card-23",
@@ -4014,7 +4036,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=39.8089667097717&lng=-76.87862037531829&z=8"
     },
     {
       "card_id": "card-24",
@@ -4194,7 +4217,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=68.19760890060373&lng=-1.7533860248091173&z=8"
     },
     {
       "card_id": "card-25",
@@ -4366,7 +4390,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-37.26692646507836&lng=-171.4505782345862&z=8"
     },
     {
       "card_id": "card-26",
@@ -4576,7 +4601,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-41.81517118578134&lng=148.26353749245405&z=8"
     },
     {
       "card_id": "card-27",
@@ -4772,7 +4798,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-39.078735479665774&lng=54.321103638843205&z=8"
     },
     {
       "card_id": "card-28",
@@ -4914,7 +4941,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-46.627071511769785&lng=-70.45801854237669&z=8"
     },
     {
       "card_id": "card-29",
@@ -5086,7 +5114,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=73.96733316946757&lng=-7.735812221421497&z=8"
     },
     {
       "card_id": "card-30",
@@ -5282,7 +5311,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-38.20097663635678&lng=-179.85205308268593&z=8"
     },
     {
       "card_id": "card-31",
@@ -5489,7 +5519,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-30.093741224848507&lng=90.92914511419626&z=8"
     },
     {
       "card_id": "card-32",
@@ -5661,7 +5692,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-49.8506803487668&lng=167.37272268271695&z=8"
     },
     {
       "card_id": "card-33",
@@ -5866,7 +5898,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-58.61712813310723&lng=-9.767208166810178&z=8"
     },
     {
       "card_id": "card-34",
@@ -6054,7 +6087,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=26.334673856625358&lng=-13.090127622996533&z=8"
     },
     {
       "card_id": "card-35",
@@ -6250,7 +6284,8 @@
           }
         ],
         "physical_association_qualified": false
-      }
+      },
+      "terrain_viewer_url": "https://vgis.elte.hu/?nl=0&proj=plate&lat=-40.19174342218558&lng=-179.51397960208416&z=8"
     }
   ]
 }
