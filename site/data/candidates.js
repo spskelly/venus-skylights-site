@@ -99,6 +99,74 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1033,
+              "unit": "pl1",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 204,
+              "unit": "Plains1",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "table_id": "08_volcanic_fields",
+              "stable_id": "5958f8cec2c94f52ec70facb79623f91dfecbf166240ce2b582d7c62778f38c2",
+              "original_oid": "7",
+              "category": "volcanic_field",
+              "relation": "inside"
+            }
+          ]
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 701347.0387755553,
+            "nearest_centers": [
+              {
+                "name": "Erinna",
+                "stable_id": "52ccc4fdda62aac9aaf3b88e8bda6a370ebc88b30858d1024d6a566dd8a1ca24",
+                "center_distance_m": 701347.0387755553,
+                "reported_diameter_km": 33.8,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 700509.079525547,
+            "nearest_centers": [
+              {
+                "name": "Erinna",
+                "stable_id": "91edec9cb0266625d6ac55dedbc5940d3823443b9eac2c226b6e47e43d7d27e9",
+                "center_distance_m": 700509.079525547,
+                "reported_diameter_km": 32.4,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -212,6 +280,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1191,
+              "unit": "ps",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 267,
+              "unit": "Plains4",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 345201.8840003686,
+            "nearest_centers": [
+              {
+                "name": "Duse",
+                "stable_id": "c8c6cd2a4312c8c09cf81eccb927f0fcc38174da383e1e6122610b8fb1b9ba27",
+                "center_distance_m": 345201.8840003686,
+                "reported_diameter_km": 30.4,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 349240.6730353122,
+            "nearest_centers": [
+              {
+                "name": "Duse",
+                "stable_id": "1ee3ccd381392c4790c0658b23fef31955e1b2eb956ba9a4463d0cd57e63df86",
+                "center_distance_m": 349240.6730353122,
+                "reported_diameter_km": 31.0,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -351,6 +479,66 @@ window.VENUS_DATA = {
         "observation": "Large rectangular steps and plateaus; compact relief unqualified.",
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 736,
+              "unit": "pl2",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 152,
+              "unit": "Plains2",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 640871.0715708819,
+            "nearest_centers": [
+              {
+                "name": "Emilia",
+                "stable_id": "ac4f63c5757e0a9c28145c1eab89ec1c67447a033224e57c88762a8f920d27e6",
+                "center_distance_m": 640871.0715708819,
+                "reported_diameter_km": 12.5,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 640871.0715708819,
+            "nearest_centers": [
+              {
+                "name": "Emilia",
+                "stable_id": "690d86eb0ed445ada36b409209b0d1220eb0e8bf03cd975da7a9ddbd85c6b5f6",
+                "center_distance_m": 640871.0715708819,
+                "reported_diameter_km": 11.9,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -433,6 +621,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 882,
+              "unit": "pl2",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 181,
+              "unit": "Plains2",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 158436.80910647786,
+            "nearest_centers": [
+              {
+                "name": "Nomeda",
+                "stable_id": "90665a29711a8373bd45868c0a22e2975420121c8db1c8084bedb6d73496a404",
+                "center_distance_m": 158436.80910647786,
+                "reported_diameter_km": 10.4,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 158188.54708491164,
+            "nearest_centers": [
+              {
+                "name": "Nomeda",
+                "stable_id": "6e5087be32c6e26601ee8f8aa25c342ad705021ce10dccbf77c4d26f601e4bc4",
+                "center_distance_m": 158188.54708491164,
+                "reported_diameter_km": 12.0,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -542,6 +790,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1191,
+              "unit": "ps",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 267,
+              "unit": "Plains4",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 201489.06968507348,
+            "nearest_centers": [
+              {
+                "name": "Wieck",
+                "stable_id": "a5422b3e568f410f412c4d30082228d815a46d8624b18a62d1bdce546c66e527",
+                "center_distance_m": 201489.06968507348,
+                "reported_diameter_km": 20.2,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 202863.8027318081,
+            "nearest_centers": [
+              {
+                "name": "Wieck",
+                "stable_id": "c4b9b8d0a27da67dd981cf077cb87652d8a62c13391e67c31f2e7b025fee4a58",
+                "center_distance_m": 202863.8027318081,
+                "reported_diameter_km": 19.4,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -624,6 +932,82 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "rifts2_0_polygon",
+              "source_objectid": 44,
+              "unit": "Rift",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 983,
+              "unit": " ",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "cclf3_0_polygon",
+              "source_objectid": 613,
+              "unit": "Coronae",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 896,
+              "unit": "Coronae",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 353663.1465238497,
+            "nearest_centers": [
+              {
+                "name": "Lu Zhi",
+                "stable_id": "6fb20877a6b0038ac3d0cd667f69275a8f4ec6a6ed3be13712d455466d2bf5b2",
+                "center_distance_m": 353663.1465238497,
+                "reported_diameter_km": 8.3,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 352505.2318577125,
+            "nearest_centers": [
+              {
+                "name": "Lu Zhi",
+                "stable_id": "b9f1fb4f9818be4acc0641656aeb5ea4a6556b4f99f17bc76e637bf49a51eabe",
+                "center_distance_m": 352505.2318577125,
+                "reported_diameter_km": 7.6,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -733,6 +1117,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1097,
+              "unit": "pl3",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 213,
+              "unit": "Plains3",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 31451.609134421302,
+            "nearest_centers": [
+              {
+                "name": "Hurston",
+                "stable_id": "417ca685aeb8151c1157d34c732e4213c696f30704d01ac275546b640a1767c0",
+                "center_distance_m": 31451.609134421302,
+                "reported_diameter_km": 52.4,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 36015.44563013088,
+            "nearest_centers": [
+              {
+                "name": "Hurston",
+                "stable_id": "7f3febeff3627ed79101277bab073905143f6654fe89465e219402b970ba38a0",
+                "center_distance_m": 36015.44563013088,
+                "reported_diameter_km": 52.3,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -846,6 +1290,74 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1019,
+              "unit": "pl2",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 202,
+              "unit": "Plains2",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "table_id": "08_volcanic_fields",
+              "stable_id": "82506f1a9c3b3bde01cb0ec33ad2c81dbe93dbc94ebe484aeb8fd3d0f15297f5",
+              "original_oid": "42",
+              "category": "volcanic_field",
+              "relation": "inside"
+            }
+          ]
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 271555.1939075336,
+            "nearest_centers": [
+              {
+                "name": "Flutra",
+                "stable_id": "a18a116cc6b89ea422fbb2297407c0ab81146780d45d45f2ca4d912bbc2a28bb",
+                "center_distance_m": 271555.1939075336,
+                "reported_diameter_km": 6.0,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 268741.4731522239,
+            "nearest_centers": [
+              {
+                "name": "Flutra",
+                "stable_id": "52adf0aef1fff40ac7c6f85217c31c6bce16b22066ea65561e6fc0e476d8a45d",
+                "center_distance_m": 268741.4731522239,
+                "reported_diameter_km": 5.5,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -958,6 +1470,74 @@ window.VENUS_DATA = {
         "observation": "Very coarse flat regions with abrupt transitions; compact relief unqualified.",
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "tess3_0_polygon",
+              "source_objectid": 364,
+              "unit": "Tessera",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1114,
+              "unit": " ",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 2221,
+              "unit": "Tessera",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 641457.4922061744,
+            "nearest_centers": [
+              {
+                "name": "Ulrique",
+                "stable_id": "fa2a95896226a38cb61bc9b275ef4ea4ec8df76c58acf5580914c5e68227f56f",
+                "center_distance_m": 641457.4922061744,
+                "reported_diameter_km": 19.6,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 634519.2957837378,
+            "nearest_centers": [
+              {
+                "name": "Ulrique",
+                "stable_id": "b12da7d7c5052c84ec2704c908f8515115e504abbde1b3e56977cedabb87539a",
+                "center_distance_m": 634519.2957837378,
+                "reported_diameter_km": 20.0,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -1097,6 +1677,66 @@ window.VENUS_DATA = {
         "observation": "Broad comparatively smooth central high/gradient; no isolated compact relief resolved at the nominal marker.",
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 736,
+              "unit": "pl2",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 152,
+              "unit": "Plains2",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 542398.6098536359,
+            "nearest_centers": [
+              {
+                "name": "Emilia",
+                "stable_id": "ac4f63c5757e0a9c28145c1eab89ec1c67447a033224e57c88762a8f920d27e6",
+                "center_distance_m": 542398.6098536359,
+                "reported_diameter_km": 12.5,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 542398.6098536359,
+            "nearest_centers": [
+              {
+                "name": "Emilia",
+                "stable_id": "690d86eb0ed445ada36b409209b0d1220eb0e8bf03cd975da7a9ddbd85c6b5f6",
+                "center_distance_m": 542398.6098536359,
+                "reported_diameter_km": 11.9,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -1210,6 +1850,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1239,
+              "unit": "pl3",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 2239,
+              "unit": "Plains3",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 213615.75592006563,
+            "nearest_centers": [
+              {
+                "name": "Howe",
+                "stable_id": "f10eb0364aebde2548912a0dc2e05f87d566570308399b988150f9fa4aa6ab7c",
+                "center_distance_m": 213615.75592006563,
+                "reported_diameter_km": 38.6,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 215572.333461816,
+            "nearest_centers": [
+              {
+                "name": "Howe",
+                "stable_id": "5243adad84796ddcb72f2b0ad9ea2bb9ee8ef26b83d4833e57f3555665c9e447",
+                "center_distance_m": 215572.333461816,
+                "reported_diameter_km": 38.5,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -1299,6 +1999,66 @@ window.VENUS_DATA = {
         "observation": "All posts have the same finite value 0xff7ffffd, implying nonpositive absolute radius; no usable terrain.",
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 929,
+              "unit": "pl2",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 189,
+              "unit": "Plains2",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 325108.0269349701,
+            "nearest_centers": [
+              {
+                "name": "Lehmann",
+                "stable_id": "8250abedb06b50c4e6873df7fc756079bd665d79ceb7d081deafcd6076516b39",
+                "center_distance_m": 325108.0269349701,
+                "reported_diameter_km": 21.7,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 327361.10546502273,
+            "nearest_centers": [
+              {
+                "name": "Lehmann",
+                "stable_id": "9f77236d925f7829b98617d4035ccf10cbc5a6bf2a3b43231170fbf5d547ba8c",
+                "center_distance_m": 327361.10546502273,
+                "reported_diameter_km": 22.8,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -1408,6 +2168,82 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "shield_0_polygon",
+              "source_objectid": 633,
+              "unit": "Shields",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1241,
+              "unit": " ",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 1867,
+              "unit": "Shields",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "table_id": "08_volcanic_fields",
+              "stable_id": "65fbf7baafa154205d089b3e18187e43e7eb00c5b3b3e272d2c02625809b18f5",
+              "original_oid": "13",
+              "category": "volcanic_field",
+              "relation": "inside"
+            }
+          ]
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 170472.47282838076,
+            "nearest_centers": [
+              {
+                "name": "Yokhtik",
+                "stable_id": "22bf2e19367d9a9afdf0966dabee469fb6c32a3eb93c67c6ee3ac323149fd007",
+                "center_distance_m": 170472.47282838076,
+                "reported_diameter_km": 11.4,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 170472.47282838076,
+            "nearest_centers": [
+              {
+                "name": "Yokhtik",
+                "stable_id": "22163f251f1e72fdcd58f4a8a06a02761175641117365d843f52f64feab45a99",
+                "center_distance_m": 170472.47282838076,
+                "reported_diameter_km": 11.5,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -1490,6 +2326,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1019,
+              "unit": "pl2",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 202,
+              "unit": "Plains2",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 111175.25870591724,
+            "nearest_centers": [
+              {
+                "name": "Matahina",
+                "stable_id": "1e29d9cfc1484ddd94bd8475f38bff0323662adfe699a2e42ea40ebc94be8727",
+                "center_distance_m": 111175.25870591724,
+                "reported_diameter_km": 8.5,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 107692.90838250592,
+            "nearest_centers": [
+              {
+                "name": "Matahina",
+                "stable_id": "a6134677ab401eaeec6612ed8210f916917218e510f080f191cd1d32a3d926fb",
+                "center_distance_m": 107692.90838250592,
+                "reported_diameter_km": 8.3,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -1599,6 +2495,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1191,
+              "unit": "ps",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 267,
+              "unit": "Plains4",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 415940.5462137521,
+            "nearest_centers": [
+              {
+                "name": "Ottavia",
+                "stable_id": "c7a44303413a1570ed2fa6fc67be7afcc7798a9cdabf49201396cf7002cbc741",
+                "center_distance_m": 415940.5462137521,
+                "reported_diameter_km": 12.9,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 408886.64982273465,
+            "nearest_centers": [
+              {
+                "name": "Ottavia",
+                "stable_id": "27d9c122198936b66c46e7f67d5030d94e65c1bb787a5ae46dab5bfb08e9a580",
+                "center_distance_m": 408886.64982273465,
+                "reported_diameter_km": 12.4,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -1708,6 +2664,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1010,
+              "unit": "pl2",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 199,
+              "unit": "Plains2",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 587301.2363327029,
+            "nearest_centers": [
+              {
+                "name": "Alcott",
+                "stable_id": "751934819b41dbae21a5594ae71a8a652b8d38d74f5a10f5229af4accb689f9d",
+                "center_distance_m": 587301.2363327029,
+                "reported_diameter_km": 66.0,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 587486.7768188033,
+            "nearest_centers": [
+              {
+                "name": "Alcott",
+                "stable_id": "9151bfec3c0c65e4f6bf488fdc780d0cb557e9769df9e1ba009411786a697c3b",
+                "center_distance_m": 587486.7768188033,
+                "reported_diameter_km": 62.7,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -1817,6 +2833,74 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1186,
+              "unit": "pl3",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 264,
+              "unit": "Plains3",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "table_id": "08_volcanic_fields",
+              "stable_id": "d74591f6e0b052552309175c2a2df1813360a3f09240f3f8460f3aa6cf2ff203",
+              "original_oid": "164",
+              "category": "volcanic_field",
+              "relation": "inside"
+            }
+          ]
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 261915.0348314095,
+            "nearest_centers": [
+              {
+                "name": "Pena",
+                "stable_id": "dae6dde95b33b2b1eead25a0af1b6b88f9ad9207a162a30fc56b6acba8fc5057",
+                "center_distance_m": 261915.0348314095,
+                "reported_diameter_km": 29.6,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 259619.68330643192,
+            "nearest_centers": [
+              {
+                "name": "Pena",
+                "stable_id": "2d156bd95f5bf9cac4ae18e0bf8c448747240501760a7fc7fa95e00a1aa6005a",
+                "center_distance_m": 259619.68330643192,
+                "reported_diameter_km": 30.5,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -1956,6 +3040,82 @@ window.VENUS_DATA = {
         "observation": "Smooth broad upper high and diagonal gradient; compact relief unqualified.",
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 959,
+              "unit": " ",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "cclf3_0_polygon",
+              "source_objectid": 601,
+              "unit": "Coronae",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 884,
+              "unit": "Coronae",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "table_id": "08_volcanic_fields",
+              "stable_id": "9add49cc45674a974e01c17d8c77e01ee4824cd21b5b79db771e42c56f01eb98",
+              "original_oid": "70",
+              "category": "volcanic_field",
+              "relation": "inside"
+            }
+          ]
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 159528.20700082273,
+            "nearest_centers": [
+              {
+                "name": "Shushan",
+                "stable_id": "ca88a4461a31b5ee903f8c9373b1c026ad8b29bde6c88d8ea061c36f957c1c0d",
+                "center_distance_m": 159528.20700082273,
+                "reported_diameter_km": 8.5,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 155724.0778736508,
+            "nearest_centers": [
+              {
+                "name": "Shushan",
+                "stable_id": "29edcbf754bf1a88270e5da7b6eea6f79a8e8b7b6bfe2c8eff211f9dbfd2142e",
+                "center_distance_m": 155724.0778736508,
+                "reported_diameter_km": 8.4,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -2065,6 +3225,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1186,
+              "unit": "pl3",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 264,
+              "unit": "Plains3",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 234635.55666349118,
+            "nearest_centers": [
+              {
+                "name": "Inkeri",
+                "stable_id": "1282d7b7038f60a550360d8b4e5b46d08a793f10e8f1f6314a8dbadf705a6714",
+                "center_distance_m": 234635.55666349118,
+                "reported_diameter_km": 10.1,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 227674.43479870103,
+            "nearest_centers": [
+              {
+                "name": "Inkeri",
+                "stable_id": "3ecec45297c8c3ed382bfa7b9b799e423c068481042ff735ca862e90b7d7f04a",
+                "center_distance_m": 227674.43479870103,
+                "reported_diameter_km": 9.3,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -2204,6 +3424,82 @@ window.VENUS_DATA = {
         "observation": "Coarse stepped regions with a higher lower-edge patch; compact relief unqualified.",
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1237,
+              "unit": " ",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "cclf3_0_polygon",
+              "source_objectid": 485,
+              "unit": "Coronae",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 768,
+              "unit": "Coronae",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "table_id": "08_volcanic_fields",
+              "stable_id": "d4822dd337840fa7538a399fe0d7a87e940620c8767baa06cd6da63505024fa7",
+              "original_oid": "5",
+              "category": "volcanic_field",
+              "relation": "inside"
+            }
+          ]
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 306543.2611080023,
+            "nearest_centers": [
+              {
+                "name": "Behn",
+                "stable_id": "45b3150c40e80da854b00f6eca66bc5ffade37769b502446bf3cf4f917523b58",
+                "center_distance_m": 306543.2611080023,
+                "reported_diameter_km": 25.4,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 300258.6199284451,
+            "nearest_centers": [
+              {
+                "name": "Behn",
+                "stable_id": "49650a14624eaa30f702f998bdb0530e8603e04365f62376b8c697ac4e0d7b8d",
+                "center_distance_m": 300258.6199284451,
+                "reported_diameter_km": 25.8,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -2317,6 +3613,82 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "shield_0_polygon",
+              "source_objectid": 623,
+              "unit": "Shields",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1008,
+              "unit": " ",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 1857,
+              "unit": "Shields",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "table_id": "08_volcanic_fields",
+              "stable_id": "6fd668c1331fd943dd6c2acb6bbf76a4c86be39786e13450664bb6014795d884",
+              "original_oid": "102",
+              "category": "volcanic_field",
+              "relation": "inside"
+            }
+          ]
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 398478.2029293482,
+            "nearest_centers": [
+              {
+                "name": "Erxleben",
+                "stable_id": "035f78810c30e711c241f248bba0a618de79d820c86cd72d96d552624ece4235",
+                "center_distance_m": 398478.2029293482,
+                "reported_diameter_km": 31.6,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 402101.3360113371,
+            "nearest_centers": [
+              {
+                "name": "Erxleben",
+                "stable_id": "6094dd8e42f5d9940bba24f29872f8b8a410c9715be321e0fe6f4337804779bd",
+                "center_distance_m": 402101.3360113371,
+                "reported_diameter_km": 31.7,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -2429,6 +3801,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1186,
+              "unit": "pl3",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 264,
+              "unit": "Plains3",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 350880.60086950014,
+            "nearest_centers": [
+              {
+                "name": "Inkeri",
+                "stable_id": "1282d7b7038f60a550360d8b4e5b46d08a793f10e8f1f6314a8dbadf705a6714",
+                "center_distance_m": 350880.60086950014,
+                "reported_diameter_km": 10.1,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 345014.9604862588,
+            "nearest_centers": [
+              {
+                "name": "Inkeri",
+                "stable_id": "3ecec45297c8c3ed382bfa7b9b799e423c068481042ff735ca862e90b7d7f04a",
+                "center_distance_m": 345014.9604862588,
+                "reported_diameter_km": 9.3,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -2514,6 +3946,74 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "rifts2_0_polygon",
+              "source_objectid": 3,
+              "unit": "Rift",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 231,
+              "unit": " ",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 3,
+              "unit": "Rift",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 269198.2095804587,
+            "nearest_centers": [
+              {
+                "name": "Daphne",
+                "stable_id": "8bad2862f85fd1cd647ca0f92f25ce0d176849682cc294b1421c516f0df75582",
+                "center_distance_m": 269198.2095804587,
+                "reported_diameter_km": 15.5,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 269198.2095804587,
+            "nearest_centers": [
+              {
+                "name": "Daphne",
+                "stable_id": "885604e6bf3b95da9618ffd8abb15d384976bfbb67550447ebb1c7b85967c0fd",
+                "center_distance_m": 269198.2095804587,
+                "reported_diameter_km": 15.5,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -2626,6 +4126,74 @@ window.VENUS_DATA = {
         "observation": "Variable banded terrain, broad relative to the target; compact relief unqualified.",
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1114,
+              "unit": " ",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "folds2_0_polygon",
+              "source_objectid": 24,
+              "unit": "Fold belt",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 1019,
+              "unit": "Fold belt",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 442114.2063895939,
+            "nearest_centers": [
+              {
+                "name": "Cleopatra",
+                "stable_id": "72e81dc2b9a58b2d02ea46f64ad12ed1530c6c72c5d6b0e2af29ae3ab82faa16",
+                "center_distance_m": 442114.2063895939,
+                "reported_diameter_km": 105.0,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 433941.5482012874,
+            "nearest_centers": [
+              {
+                "name": "Cleopatra",
+                "stable_id": "98facc8fbe90c1b8b0d80d6df45b56c2c68803b33f3493ca265cb5f1a256a45a",
+                "center_distance_m": 433941.5482012874,
+                "reported_diameter_km": 105.0,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -2738,6 +4306,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1186,
+              "unit": "pl3",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 264,
+              "unit": "Plains3",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 330204.17869280156,
+            "nearest_centers": [
+              {
+                "name": "Leah",
+                "stable_id": "c90c4acdd9e00c132a470ce81fe0c441792506ff2f636adeff59eb1d58978bac",
+                "center_distance_m": 330204.17869280156,
+                "reported_diameter_km": 12.0,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 330204.17869280156,
+            "nearest_centers": [
+              {
+                "name": "Leah",
+                "stable_id": "cdef3335eb9fd5a23fca62b9585475986221f6eb21cad84aec43774394dbe5be",
+                "center_distance_m": 330204.17869280156,
+                "reported_diameter_km": 14.3,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -2880,6 +4508,74 @@ window.VENUS_DATA = {
         "observation": "Broad smooth gradient with stepped edges; no distinct compact relief resolved at the nominal marker.",
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1240,
+              "unit": "ps",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 290,
+              "unit": "Plains4",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "table_id": "08_volcanic_fields",
+              "stable_id": "e2c08f860d96619ef43f117ec1710c630300a7f8ebc29655e3dc41f54225aeb1",
+              "original_oid": "4",
+              "category": "volcanic_field",
+              "relation": "inside"
+            }
+          ]
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 107888.97329379503,
+            "nearest_centers": [
+              {
+                "name": "",
+                "stable_id": "aaee3d665ce9adc1b1c16619e1610567d554abaae83ff2f794d10dfa76072cf8",
+                "center_distance_m": 107888.97329379503,
+                "reported_diameter_km": 2.6,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 106839.41923716947,
+            "nearest_centers": [
+              {
+                "name": "unnamed",
+                "stable_id": "b12cf6702cb5feda3236fb35869bbf91a022b7a98b734b63448f592c213c4584",
+                "center_distance_m": 106839.41923716947,
+                "reported_diameter_km": 4.2,
+                "diameter_semantics": "equivalent_single_crater_diameter_for_field"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -2992,6 +4688,90 @@ window.VENUS_DATA = {
         "observation": "Large rectangular plateaus; compact relief unqualified.",
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "shield_0_polygon",
+              "source_objectid": 587,
+              "unit": "Shields",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 780,
+              "unit": " ",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "cclf3_0_polygon",
+              "source_objectid": 582,
+              "unit": "Coronae",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 865,
+              "unit": "Coronae",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "table_id": "08_volcanic_fields",
+              "stable_id": "27ca650f79fa6349ecdd04a58f601a27006a8a21f266d9762184f598e3fdc65c",
+              "original_oid": "93",
+              "category": "volcanic_field",
+              "relation": "inside"
+            }
+          ]
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 516086.0494871497,
+            "nearest_centers": [
+              {
+                "name": "Kosi",
+                "stable_id": "955c4884d45fbfc1aa1b99194986510c98d28f2955e295e15ce331eaf2c865f9",
+                "center_distance_m": 516086.0494871497,
+                "reported_diameter_km": 7.7,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 511992.2550687102,
+            "nearest_centers": [
+              {
+                "name": "Kosi",
+                "stable_id": "b6ba0db2550a5bf9fc186a23a8e36aad08f808d19740732baec4f35786743b83",
+                "center_distance_m": 511992.2550687102,
+                "reported_diameter_km": 7.2,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -3074,6 +4854,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1233,
+              "unit": " ",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 1295,
+              "unit": "Volcano",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 285986.3954473884,
+            "nearest_centers": [
+              {
+                "name": "Bernadette",
+                "stable_id": "a1bda8edc8fb585c4a5d89a46fedd57c8f8182a3b701ab141e9a72df4d8ccc9e",
+                "center_distance_m": 285986.3954473884,
+                "reported_diameter_km": 12.8,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 285955.90609389363,
+            "nearest_centers": [
+              {
+                "name": "Bernadette",
+                "stable_id": "ac3418c1eabd846819cd35d33bd4076b56e35f743a82f43b8d7a22a0fa1dedb5",
+                "center_distance_m": 285955.90609389363,
+                "reported_diameter_km": 13.5,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -3186,6 +5026,66 @@ window.VENUS_DATA = {
         "observation": "Broad horizontal bands and stepped regions; compact relief unqualified.",
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 2,
+              "unit": "pl2",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 57,
+              "unit": "Plains2",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 477439.03941798804,
+            "nearest_centers": [
+              {
+                "name": "Grazina",
+                "stable_id": "9d23e2b8a7c1ac132556cfb6379615e8a3168e30ba472c0793038792787a1016",
+                "center_distance_m": 477439.03941798804,
+                "reported_diameter_km": 16.5,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 474266.8680758211,
+            "nearest_centers": [
+              {
+                "name": "Grazina",
+                "stable_id": "6d9786f3eb44342b0f5a77d16b370e8577350893c84f3c2477af0372d99fa7ad",
+                "center_distance_m": 474266.8680758211,
+                "reported_diameter_km": 15.6,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -3322,6 +5222,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1186,
+              "unit": "pl3",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 264,
+              "unit": "Plains3",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 273416.53368757624,
+            "nearest_centers": [
+              {
+                "name": "Ulpu",
+                "stable_id": "1812618d1a75e07bf7a614304b8e40d9e486635c3c689ef4087a79624daa8190",
+                "center_distance_m": 273416.53368757624,
+                "reported_diameter_km": 7.0,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 271416.1680300651,
+            "nearest_centers": [
+              {
+                "name": "Ulpu",
+                "stable_id": "022cc1da122d247e809e1c18abb8a6b40eb6dc1fa7e7e457b9ff1e7353eb3cee",
+                "center_distance_m": 271416.1680300651,
+                "reported_diameter_km": 8.3,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -3461,6 +5421,74 @@ window.VENUS_DATA = {
         "observation": "Coarse rectangular patches; compact relief unqualified.",
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 718,
+              "unit": "ps",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 146,
+              "unit": "Plains4",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "table_id": "08_volcanic_fields",
+              "stable_id": "e56d05b7793c2d6f01938eba2a72a48d6c79c73c800c97a5865041e656fa6b50",
+              "original_oid": "64",
+              "category": "volcanic_field",
+              "relation": "inside"
+            }
+          ]
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 338818.0839482269,
+            "nearest_centers": [
+              {
+                "name": "Amanda",
+                "stable_id": "fe6ff09a461190fd03b178faee2809fb36f57dd334ce47c456beced29bf88c2b",
+                "center_distance_m": 338818.0839482269,
+                "reported_diameter_km": 12.5,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 344277.0997660789,
+            "nearest_centers": [
+              {
+                "name": "Amanda",
+                "stable_id": "c8314fc924086f2e21f1848bb3cc9847bdd80e5c32ae933c36ead400da65aa3e",
+                "center_distance_m": 344277.0997660789,
+                "reported_diameter_km": 14.8,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -3573,6 +5601,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1239,
+              "unit": "pl3",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 2239,
+              "unit": "Plains3",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 87549.832791191,
+            "nearest_centers": [
+              {
+                "name": "Valadon",
+                "stable_id": "c087693a494b90b054f88877b2b2390f2977ca0781ab53349663b25fee8e2ae7",
+                "center_distance_m": 87549.832791191,
+                "reported_diameter_km": 25.2,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 82398.7482058909,
+            "nearest_centers": [
+              {
+                "name": "Valadon",
+                "stable_id": "f801e2942fa02eeef4f0a80d39f2831467e45338fb005a828f083f638fc370de",
+                "center_distance_m": 82398.7482058909,
+                "reported_diameter_km": 26.2,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -3686,6 +5774,98 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "shield_0_polygon",
+              "source_objectid": 665,
+              "unit": "Shields",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 957,
+              "unit": " ",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "lvonly_0_polygon",
+              "source_objectid": 127,
+              "unit": "Volcano",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "flow_0_polygon",
+              "source_objectid": 48,
+              "unit": "Flow field",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 1299,
+              "unit": "Volcano",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "table_id": "08_volcanic_fields",
+              "stable_id": "4de23b5b344ce3e263c7998c3ab09838560dc9bc0230a8f10a354f4ba8758f55",
+              "original_oid": "30",
+              "category": "volcanic_field",
+              "relation": "inside"
+            }
+          ]
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 244836.8355049147,
+            "nearest_centers": [
+              {
+                "name": "Alcott",
+                "stable_id": "751934819b41dbae21a5594ae71a8a652b8d38d74f5a10f5229af4accb689f9d",
+                "center_distance_m": 244836.8355049147,
+                "reported_diameter_km": 66.0,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 244685.5603014086,
+            "nearest_centers": [
+              {
+                "name": "Alcott",
+                "stable_id": "9151bfec3c0c65e4f6bf488fdc780d0cb557e9769df9e1ba009411786a697c3b",
+                "center_distance_m": 244685.5603014086,
+                "reported_diameter_km": 62.7,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -3798,6 +5978,82 @@ window.VENUS_DATA = {
         "observation": "Broad smooth gradient/high, without isolated target-scale relief resolved.",
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "shield_0_polygon",
+              "source_objectid": 210,
+              "unit": "Shields",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            },
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 414,
+              "unit": " ",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 1494,
+              "unit": "Shields",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "table_id": "08_volcanic_fields",
+              "stable_id": "6760d0d0595678073ad4fc8d1f7764fb49d676343a628809734dcbb019d54234",
+              "original_oid": "347",
+              "category": "volcanic_field",
+              "relation": "inside"
+            }
+          ]
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 290885.6913805829,
+            "nearest_centers": [
+              {
+                "name": "Audrey",
+                "stable_id": "73801e1521e53fd8c13d2722cea8f868ff0d9af8ff31088bef6c249bdb13f549",
+                "center_distance_m": 290885.6913805829,
+                "reported_diameter_km": 15.2,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 290885.6913805829,
+            "nearest_centers": [
+              {
+                "name": "Audrey",
+                "stable_id": "0c94a509e92119cb89acdb7e918fb37cfc6824661404b9fb9bc01d2659f98a44",
+                "center_distance_m": 290885.6913805829,
+                "reported_diameter_km": 15.3,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     },
     {
@@ -3934,6 +6190,66 @@ window.VENUS_DATA = {
         "observation": null,
         "stereo_only_support_qualified": false,
         "compact_relief_qualified": false
+      },
+      "map_context": {
+        "geology": {
+          "status": "assessed",
+          "memberships": [
+            {
+              "layer_id": "plains_0_polygon",
+              "source_objectid": 1186,
+              "unit": "pl3",
+              "relation": "inside",
+              "accuracy_m": 225,
+              "derivation": "individual_feature_class"
+            }
+          ],
+          "processing_comparisons": [
+            {
+              "layer_id": "venusgeology2",
+              "source_objectid": 264,
+              "unit": "Plains3",
+              "relation": "inside",
+              "accuracy_m": 5000,
+              "derivation": "derived_5000m_clustered_tapestry"
+            }
+          ]
+        },
+        "volcanic": {
+          "status": "assessed",
+          "memberships": []
+        },
+        "impacts": [
+          {
+            "table_id": "usgs_craters",
+            "status": "available",
+            "minimum_distance_m": 482887.8014070284,
+            "nearest_centers": [
+              {
+                "name": "Ulpu",
+                "stable_id": "1812618d1a75e07bf7a614304b8e40d9e486635c3c689ef4087a79624daa8190",
+                "center_distance_m": 482887.8014070284,
+                "reported_diameter_km": 7.0,
+                "diameter_semantics": "catalog_diameter_largest_member_for_M"
+              }
+            ]
+          },
+          {
+            "table_id": "lpi_main",
+            "status": "available",
+            "minimum_distance_m": 479995.1341728688,
+            "nearest_centers": [
+              {
+                "name": "Ulpu",
+                "stable_id": "022cc1da122d247e809e1c18abb8a6b40eb6dc1fa7e7e457b9ff1e7353eb3cee",
+                "center_distance_m": 479995.1341728688,
+                "reported_diameter_km": 8.3,
+                "diameter_semantics": "area_equivalent_rim_diameter"
+              }
+            ]
+          }
+        ],
+        "physical_association_qualified": false
       }
     }
   ]
