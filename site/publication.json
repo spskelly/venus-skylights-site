@@ -1,9 +1,9 @@
 {
   "schema": "venus-publication-v1",
-  "at_utc": "2026-12-07T01:22:30.407161+00:00",
+  "at_utc": "2026-12-07T01:26:12.987139+00:00",
   "card_count": 35,
   "payload_file_count": 78,
-  "payload_bytes": 27155726,
+  "payload_bytes": 27155855,
   "files": [
     {
       "path": ".nojekyll",
@@ -382,8 +382,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 8356,
-      "sha256": "529a883002d4fa7dd395431dabd69cc812819fedb97fb1bd8f99fdd8543b92f2"
+      "bytes": 8485,
+      "sha256": "8acb2ffd5087b167d8ba4220bb734da4a9c1c3cb7f7d07629f3b941a88b26ec3"
     },
     {
       "path": "site.js",
