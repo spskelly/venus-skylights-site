@@ -1,9 +1,9 @@
 {
   "schema": "venus-publication-v1",
-  "at_utc": "2026-12-07T01:42:48.031893+00:00",
+  "at_utc": "2026-12-07T02:16:33.638671+00:00",
   "card_count": 35,
   "payload_file_count": 78,
-  "payload_bytes": 27162319,
+  "payload_bytes": 27218580,
   "files": [
     {
       "path": ".nojekyll",
@@ -367,18 +367,18 @@
     },
     {
       "path": "data/candidates.csv",
-      "bytes": 10667,
-      "sha256": "ddd2b2f527ae2bd9bb3246ee9b7a258cb4040494c1f7d1e0f5a5c38e27feed3c"
+      "bytes": 11636,
+      "sha256": "42848ab7613a3408c02c41e5edce94cdb923c9c6803813c7fc16b47f08130d7e"
     },
     {
       "path": "data/candidates.js",
-      "bytes": 110229,
-      "sha256": "427ddb4433feea07aedd9e16cb710f99b383c51486f2800207801c5f55a503a1"
+      "bytes": 136116,
+      "sha256": "bf0f1eafb34794b6b82400c4d062481b13c511d535c50e95dce61a84e0586eb8"
     },
     {
       "path": "data/candidates.json",
-      "bytes": 110208,
-      "sha256": "e1f3af4ec29f4d9a17ac877b15695d9df7a857716b90ece8e33f20abbc59ea19"
+      "bytes": 136095,
+      "sha256": "5eec8b10d0c8d767c57421d547e1fbd257ed7c49324717782ed4b322f745c9eb"
     },
     {
       "path": "index.html",
@@ -387,13 +387,13 @@
     },
     {
       "path": "site.js",
-      "bytes": 8668,
-      "sha256": "96ee69c428ef8e332cae0c889f5e69ad90b99263903a27566c382653c55037de"
+      "bytes": 11349,
+      "sha256": "7baeb736a112277d8cee7f539942ccbefe375902e0b524ab90a28c7d58e21d2d"
     },
     {
       "path": "style.css",
-      "bytes": 9849,
-      "sha256": "0757fc4df6a3db2026159b158017c87be59cbeec0b4442074b058859f65d564b"
+      "bytes": 10686,
+      "sha256": "8684026ea6889c9828af6710a9a8407bb0a42e2e6869469586184a9cc870d48c"
     }
   ]
 }

@@ -82,7 +82,24 @@
           ],
           "image_asset": "assets/card-01-FR75S339.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-02",
@@ -178,7 +195,24 @@
           ],
           "image_asset": "assets/card-02-FR83S021.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-03",
@@ -297,7 +331,27 @@
           ],
           "image_asset": "assets/card-03-FR21S085.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "regional_context_available",
+        "inside_nominal_bounds": true,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": "261cbacc8831abb9781e776f309c626486a6336937faec7025014123c8f58ca8",
+        "shape": [
+          33,
+          33
+        ],
+        "usable_posts": 1089,
+        "finite_posts": 1089,
+        "total_posts": 1089,
+        "elevation_min_m": 11257.0,
+        "elevation_max_m": 11339.0,
+        "elevation_median_m": 11290.0,
+        "observation": "Large rectangular steps and plateaus; compact relief unqualified.",
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-04",
@@ -362,7 +416,24 @@
           ],
           "image_asset": "assets/card-04-FR51S055.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-05",
@@ -454,7 +525,24 @@
           ],
           "image_asset": "assets/card-05-FL75S237.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-06",
@@ -519,7 +607,24 @@
           ],
           "image_asset": "assets/card-06-FL45S301.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-07",
@@ -611,7 +716,24 @@
           ],
           "image_asset": "assets/card-07-FL77S093.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-08",
@@ -707,7 +829,24 @@
           ],
           "image_asset": "assets/card-08-FL71S106.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-09",
@@ -799,7 +938,27 @@
           ],
           "image_asset": "assets/card-09-FR73N039.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "regional_context_available",
+        "inside_nominal_bounds": true,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": "f58ead986983f8d6df5f8e404a9b70e00262a9a9dd25546a705d87ed8eaa53e8",
+        "shape": [
+          33,
+          33
+        ],
+        "usable_posts": 1089,
+        "finite_posts": 1089,
+        "total_posts": 1089,
+        "elevation_min_m": 12744.0,
+        "elevation_max_m": 12942.0,
+        "elevation_median_m": 12876.0,
+        "observation": "Very coarse flat regions with abrupt transitions; compact relief unqualified.",
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-10",
@@ -918,7 +1077,27 @@
           ],
           "image_asset": "assets/card-10-FR23S091.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "regional_context_available",
+        "inside_nominal_bounds": true,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": "55c0748d71646bb26fbc50b0524e1c40ebcf18536e58280d2745160033f6520b",
+        "shape": [
+          33,
+          33
+        ],
+        "usable_posts": 1089,
+        "finite_posts": 1089,
+        "total_posts": 1089,
+        "elevation_min_m": 11394.2109375,
+        "elevation_max_m": 11640.455078125,
+        "elevation_median_m": 11510.220703125,
+        "observation": "Broad comparatively smooth central high/gradient; no isolated compact relief resolved at the nominal marker.",
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-11",
@@ -1014,7 +1193,24 @@
           ],
           "image_asset": "assets/card-11-FL47S177.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-12",
@@ -1083,7 +1279,27 @@
           ],
           "image_asset": "assets/card-12-FL43S035.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "numerically_unusable",
+        "inside_nominal_bounds": true,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": "1fd70f40d67921ad2a7693614d1d1ebf2d2565a782ce2ba406acf7279c5cea98",
+        "shape": [
+          33,
+          33
+        ],
+        "usable_posts": 0,
+        "finite_posts": 1089,
+        "total_posts": 1089,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": "All posts have the same finite value 0xff7ffffd, implying nonpositive absolute radius; no usable terrain.",
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-13",
@@ -1175,7 +1391,24 @@
           ],
           "image_asset": "assets/card-13-FR49S160.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-14",
@@ -1240,7 +1473,24 @@
           ],
           "image_asset": "assets/card-14-FR71S066.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-15",
@@ -1332,7 +1582,24 @@
           ],
           "image_asset": "assets/card-15-FR47S193.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-16",
@@ -1424,7 +1691,24 @@
           ],
           "image_asset": "assets/card-16-FL57S343.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-17",
@@ -1516,7 +1800,24 @@
           ],
           "image_asset": "assets/card-17-FL25S189.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-18",
@@ -1635,7 +1936,27 @@
           ],
           "image_asset": "assets/card-18-FR43S071.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "regional_context_available",
+        "inside_nominal_bounds": true,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": "ed85f5b6fee1a5c35e6e1e3581cabfaa257519c8917d7b9da23b7f1626286b3b",
+        "shape": [
+          33,
+          33
+        ],
+        "usable_posts": 1089,
+        "finite_posts": 1089,
+        "total_posts": 1089,
+        "elevation_min_m": 11654.2509765625,
+        "elevation_max_m": 12096.3125,
+        "elevation_median_m": 11858.4716796875,
+        "observation": "Smooth broad upper high and diagonal gradient; compact relief unqualified.",
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-19",
@@ -1727,7 +2048,24 @@
           ],
           "image_asset": "assets/card-19-FL31S223.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-20",
@@ -1846,7 +2184,27 @@
           ],
           "image_asset": "assets/card-20-FL35S141.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "regional_context_available",
+        "inside_nominal_bounds": true,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": "2d0f122d166f515edc5da1f1cf9ea4e00a281f566633a846055d9be93e234d32",
+        "shape": [
+          33,
+          33
+        ],
+        "usable_posts": 1089,
+        "finite_posts": 1089,
+        "total_posts": 1089,
+        "elevation_min_m": 12942.0,
+        "elevation_max_m": 13031.021484375,
+        "elevation_median_m": 12973.0,
+        "observation": "Coarse stepped regions with a higher lower-edge patch; compact relief unqualified.",
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-21",
@@ -1942,7 +2300,24 @@
           ],
           "image_asset": "assets/card-21-FL47S035.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-22",
@@ -2037,7 +2412,24 @@
           ],
           "image_asset": "assets/card-22-FR31S227.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-23",
@@ -2105,7 +2497,24 @@
           ],
           "image_asset": "assets/card-23-FL39N283.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-24",
@@ -2197,7 +2606,27 @@
           ],
           "image_asset": "assets/card-24-FL69N358.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "regional_context_available",
+        "inside_nominal_bounds": true,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": "f2ec9b763781fa625234f7c599c859e6957d638b42ad5722820d5d705cafef92",
+        "shape": [
+          33,
+          33
+        ],
+        "usable_posts": 1089,
+        "finite_posts": 1089,
+        "total_posts": 1089,
+        "elevation_min_m": 15045.5244140625,
+        "elevation_max_m": 16030.7314453125,
+        "elevation_median_m": 15604.685546875,
+        "observation": "Variable banded terrain, broad relative to the target; compact relief unqualified.",
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-25",
@@ -2292,7 +2721,24 @@
           ],
           "image_asset": "assets/card-25-FR37S189.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-26",
@@ -2414,7 +2860,27 @@
           ],
           "image_asset": "assets/card-26-FO41S149.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "regional_context_available",
+        "inside_nominal_bounds": true,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": "90abc5e3d545a39e57fa96cb8b5260897e2ef6f226596eaeb4057615366f8e82",
+        "shape": [
+          33,
+          33
+        ],
+        "usable_posts": 1089,
+        "finite_posts": 1089,
+        "total_posts": 1089,
+        "elevation_min_m": 11692.0615234375,
+        "elevation_max_m": 11803.9248046875,
+        "elevation_median_m": 11775.5703125,
+        "observation": "Broad smooth gradient with stepped edges; no distinct compact relief resolved at the nominal marker.",
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-27",
@@ -2506,7 +2972,27 @@
           ],
           "image_asset": "assets/card-27-FR39S055.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "regional_context_available",
+        "inside_nominal_bounds": true,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": "37b2c0285ec6d44d163cdd2086b8de7f7a0ca9e0c8906af8db42948ebab6639e",
+        "shape": [
+          33,
+          33
+        ],
+        "usable_posts": 1089,
+        "finite_posts": 1089,
+        "total_posts": 1089,
+        "elevation_min_m": 11529.0,
+        "elevation_max_m": 11615.0,
+        "elevation_median_m": 11554.0625,
+        "observation": "Large rectangular plateaus; compact relief unqualified.",
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-28",
@@ -2571,7 +3057,24 @@
           ],
           "image_asset": "assets/card-28-FL47S289.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-29",
@@ -2663,7 +3166,27 @@
           ],
           "image_asset": "assets/card-29-FL73N351.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "regional_context_available",
+        "inside_nominal_bounds": true,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": "4e504ff970d0200465bedfc33c2e1f7d277dad8813801ed40d34076c2236fbc6",
+        "shape": [
+          33,
+          33
+        ],
+        "usable_posts": 1089,
+        "finite_posts": 1089,
+        "total_posts": 1089,
+        "elevation_min_m": 13108.013671875,
+        "elevation_max_m": 13342.736328125,
+        "elevation_median_m": 13193.8896484375,
+        "observation": "Broad horizontal bands and stepped regions; compact relief unqualified.",
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-30",
@@ -2782,7 +3305,24 @@
           ],
           "image_asset": "assets/card-30-FL39S181.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-31",
@@ -2901,7 +3441,27 @@
           ],
           "image_asset": "assets/card-31-FR31S091.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "regional_context_available",
+        "inside_nominal_bounds": true,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": "e9d640b3c7ecfe5fdaaaeb34d4e8ac134e8d73aef3958571b89fad6719db03bb",
+        "shape": [
+          33,
+          33
+        ],
+        "usable_posts": 1089,
+        "finite_posts": 1089,
+        "total_posts": 1089,
+        "elevation_min_m": 11715.0,
+        "elevation_max_m": 11777.0,
+        "elevation_median_m": 11747.7431640625,
+        "observation": "Coarse rectangular patches; compact relief unqualified.",
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-32",
@@ -2996,7 +3556,24 @@
           ],
           "image_asset": "assets/card-32-FR49S166.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-33",
@@ -3092,7 +3669,24 @@
           ],
           "image_asset": "assets/card-33-FL59S349.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-34",
@@ -3184,7 +3778,27 @@
           ],
           "image_asset": "assets/card-34-FL27N347.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "regional_context_available",
+        "inside_nominal_bounds": true,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": "e5132081c4b1a925e14205947da6a7bf313c9f8ac9c1ab6bd931d87de45185d2",
+        "shape": [
+          33,
+          33
+        ],
+        "usable_posts": 1089,
+        "finite_posts": 1089,
+        "total_posts": 1089,
+        "elevation_min_m": 11996.2744140625,
+        "elevation_max_m": 12137.0634765625,
+        "elevation_median_m": 12081.4033203125,
+        "observation": "Broad smooth gradient/high, without isolated target-scale relief resolved.",
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     },
     {
       "card_id": "card-35",
@@ -3303,7 +3917,24 @@
           ],
           "image_asset": "assets/card-35-FR41S181.png"
         }
-      ]
+      ],
+      "stereo_topography": {
+        "product_id": "herrick2020-fused-cycle1-cycle3",
+        "status": "outside_product_bounds",
+        "inside_nominal_bounds": false,
+        "source_url": "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_stereo_topography/data/mosaic_allstereo.img",
+        "window_sha256": null,
+        "shape": null,
+        "usable_posts": null,
+        "finite_posts": null,
+        "total_posts": null,
+        "elevation_min_m": null,
+        "elevation_max_m": null,
+        "elevation_median_m": null,
+        "observation": null,
+        "stereo_only_support_qualified": false,
+        "compact_relief_qualified": false
+      }
     }
   ]
 }
